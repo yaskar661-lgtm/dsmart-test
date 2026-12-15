@@ -1,0 +1,46 @@
+name: DSMART GUNCELLE
+
+on:
+  schedule:
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dsmart
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Bagimliliklari kur
+        run: |
+          pip install -U pip
+          pip install playwright requests
+          playwright install chromium --with-deps
+
+      - name: Git guncelle
+        run: |
+          git pull --rebase || true
+
+      - name: DSAMRT calistir
+        run: python dsamrt_v2.py
+
+      - name: Degisikligi kaydet
+        run: |
+          git config user.name "MIRTI68 Bot"
+          git config user.email "mirti68@users.noreply.github.com"
+          git add dsamrt.m3u dsamrt_test.m3u
+          git diff --cached --quiet || git commit -m "DSAMRT guncelle"
+          git push || (git pull --rebase && git push)
