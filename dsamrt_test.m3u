@@ -1,0 +1,42 @@
+#EXTM3U url-tvg="https://raw.githubusercontent.com/ipmirti68/epg/main/epg.xml" x-tvg-url="https://raw.githubusercontent.com/ipmirti68/epg/main/epg.xml"
+# Güncelleme: 2026-12-15 16:24 UTC | MIRTI68 DSAMRT v10.8 (DİREKT)
+#EXTINF:-1 tvg-id="kanald" tvg-name="KANAL D" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Kanal_D_logo.svg/512px-Kanal_D_logo.svg.png" group-title="🟨◆ ULUSALᴴᴰ ⭕",KANAL D
+#EXTVLCOPT:http-referrer=https://www.dsmartgo.com.tr/
+#EXTVLCOPT:http-origin=https://www.dsmartgo.com.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+https://demiroren.daioncdn.net/kanald-uydu/kanald-uydu_1080p.m3u8?e=1797366199&rid=e0d59e3e1ef104238bf5e9f1c3a212b4&st=NNAO9qZHaUkEE3aN6sCPTQ&userid=ed0&sid=906i461rzg9j&app=42d62312-b0b1-4817-bf36-da17d99cffa2&ce=2
+#EXTINF:-1 tvg-id="teve2" tvg-name="TEVE2" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/main/teve2.png" group-title="🟨◆ ULUSALᴴᴰ ⭕",TEVE2
+#EXTVLCOPT:http-referrer=https://www.dsmartgo.com.tr/
+#EXTVLCOPT:http-origin=https://www.dsmartgo.com.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+https://demiroren.daioncdn.net/teve2/teve2_1080p.m3u8?e=1797366211&rid=7c5cfb0383a04c473760da58519aa60e&st=7jM7LSKtemXV41FMphv3_w&userid=ed0&sid=906i4m40h9uz&app=1490e3ae-2a5d-47a7-8960-289fb7734bb3&ce=2
+#EXTINF:-1 tvg-id="showtv" tvg-name="SHOW TV" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/main/showtv.png" group-title="🟨◆ ULUSALᴴᴰ ⭕",SHOW TV
+#EXTVLCOPT:http-referrer=https://www.dsmartgo.com.tr/
+#EXTVLCOPT:http-origin=https://www.dsmartgo.com.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+https://demiroren.daioncdn.net/showtv/showtv_1080p.m3u8?e=1797366220&rid=1044813ed30a37832facbbcf937c994a&st=djBdK4MeyH-nkwe5xoqd-w&userid=ed0&sid=906i54wehgl9&app=86adf4a3-489b-43ac-80eb-ad4317e0c27c&ce=2
+#EXTINF:-1 tvg-id="atv" tvg-name="ATV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/ATV_logo.svg/512px-ATV_logo.svg.png" group-title="🟨◆ ULUSALᴴᴰ ⭕",ATV
+#EXTVLCOPT:http-referrer=https://www.dsmartgo.com.tr/
+#EXTVLCOPT:http-origin=https://www.dsmartgo.com.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+https://dsmartgo.daioncdn.net/atv/atv_1080p.m3u8?e=1797366230&ppid=b5b93a916372467fbc46486023b825f8&rid=6853161ffe49f6b936e5caa6872525bd&st=k_jNxF06xGr9A03wp6HcYA&user_p=ad=true&userid=ed0&sid=906i5p8uzwt5&app=02cd485d-3ea0-41c3-a88c-30b72792fff1&ce=2
+#EXTINF:-1 tvg-id="trt1" tvg-name="TRT 1" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/main/trt1.png" group-title="🟨◆ ULUSALᴴᴰ ⭕",TRT 1
+#EXTVLCOPT:http-referrer=https://www.dsmartgo.com.tr/
+#EXTVLCOPT:http-origin=https://www.dsmartgo.com.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+https://dsmart-new-live.ercdn.net/trt1/trt11080p_1.m3u8?dvr=10m&userid=ed0&rid=50e12c005126471f43a70d7b1a571931&st=-ayQPBnECozkKffK6ZyzZg&e=1797366240&
+#EXTINF:-1 tvg-id="star" tvg-name="STAR TV" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/main/startv.png" group-title="🟨◆ ULUSALᴴᴰ ⭕",STAR TV
+#EXTVLCOPT:http-referrer=https://www.dsmartgo.com.tr/
+#EXTVLCOPT:http-origin=https://www.dsmartgo.com.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+https://dsmartgo.daioncdn.net/startv/startv_720p.m3u8?e=1797366250&ppid=b5b93a916372467fbc46486023b825f8&rid=b17e04ba2a088ce3aa5bf1293a833539&st=R7P-AWprhvwtm1ZnMz3-sA&user_p=ad=true&userid=ed0&sid=906i6psbiwax&app=26c97f7b-3d7d-4c8a-b9d7-e8e3eb7723e0&ce=2
+#EXTINF:-1 tvg-id="now" tvg-name="NOW" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/main/now.png" group-title="🟨◆ ULUSALᴴᴰ ⭕",NOW
+#EXTVLCOPT:http-referrer=https://www.dsmartgo.com.tr/
+#EXTVLCOPT:http-origin=https://www.dsmartgo.com.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+https://dsmart-new-live.ercdn.net/nowtv/nowtv1080p_1.m3u8?dvr=20m&userid=ed0&rid=a803b0861cb7bcab2078af5eb31f2091&st=3jGUZO05ygJaoEJZx4VpDw&e=1797366260&
+#EXTINF:-1 tvg-id="tv8" tvg-name="TV8" tvg-logo="https://raw.githubusercontent.com/ipmirti68/Logo/main/tv8.png" group-title="🟨◆ ULUSALᴴᴰ ⭕",TV8
+#EXTVLCOPT:http-referrer=https://www.dsmartgo.com.tr/
+#EXTVLCOPT:http-origin=https://www.dsmartgo.com.tr
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36
+https://dsmart-new-live.ercdn.net/tv8/tv81080p_1.m3u8?dvr=10m&userid=ed0&rid=40b2b36b7f396c3edc1475fd12dfa969&st=pUecH0cU_18j5km5XrxvLA&e=1797366269&
